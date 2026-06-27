@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>先做清单 - 支持</title>
+  <style>
+    :root {
+      --bg: #f4f7fb;
+      --card: rgba(255, 255, 255, 0.94);
+      --text: #172031;
+      --muted: #627089;
+      --line: #d7e0ee;
+      --accent: #5ba8ff;
+      --green: #69c8a4;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at 10% 10%, rgba(91, 168, 255, 0.18), transparent 26%),
+        radial-gradient(circle at 90% 0%, rgba(105, 200, 164, 0.16), transparent 24%),
+        linear-gradient(180deg, #fbfdff 0%, var(--bg) 100%);
+      line-height: 1.75;
+    }
+    .wrap {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 40px 20px 80px;
+    }
+    .hero, .card {
+      background: var(--card);
+      border: 1px solid rgba(215, 224, 238, 0.95);
+      border-radius: 28px;
+      box-shadow: 0 20px 60px rgba(44, 68, 117, 0.08);
+      backdrop-filter: blur(10px);
+    }
+    .hero { padding: 30px 24px; margin-bottom: 18px; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 18px;
+    }
+    .card { padding: 22px 20px; }
+    h1, h2, h3 { margin: 0 0 10px; line-height: 1.25; }
+    h1 { font-size: 36px; }
+    h2 { font-size: 18px; }
+    p, li { font-size: 16px; }
+    .lead { color: var(--muted); }
+    .tag {
+      display: inline-block;
+      margin-bottom: 14px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: rgba(91, 168, 255, 0.12);
+      color: #266ec9;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .ok {
+      color: #247d60;
+      background: rgba(105, 200, 164, 0.14);
+      padding: 5px 10px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      display: inline-block;
+      margin-top: 8px;
+    }
+    ul { padding-left: 20px; margin: 10px 0 0; }
+    a { color: #266ec9; word-break: break-all; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="hero">
+      <div class="tag">先做清单</div>
+      <h1>支持中心</h1>
+      <p class="lead">先做清单是一款把五年目标、今日行动、专注执行和晚间复盘串起来的任务管理工具。</p>
+      <span class="ok">当前服务状态：可用</span>
+    </section>
+
+    <section class="grid">
+      <article class="card">
+        <h2>功能说明</h2>
+        <ul>
+          <li>文字 / 语音快速录入任务</li>
+          <li>AI 辅助拆解任务与行动步骤</li>
+          <li>主任务 / 子任务专注计时</li>
+          <li>任务复盘与推进记录</li>
+          <li>云端同步、本地备份、导出、导入</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h2>常见问题</h2>
+        <ul>
+          <li>语音功能需要开启麦克风与语音识别权限</li>
+          <li>AI 功能依赖网络连接</li>
+          <li>免费体验额度可能存在每日限制</li>
+          <li>开启同步后，任务数据会用于你的跨设备清单同步</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h2>联系我们</h2>
+        <p>如需反馈问题、申请支持、处理隐私相关请求，或申请删除账号与本机数据，请通过以下邮箱联系我：</p>
+        <p><a href="mailto:eibceibc@icloud.com">eibceibc@icloud.com</a></p>
+      </article>
+
+      <article class="card">
+        <h2>账号删除</h2>
+        <p>如果你已登录 Apple 账号，可在 App 内按以下路径删除账号与本机数据：</p>
+        <ul>
+          <li>首页</li>
+          <li>点击顶部第二排最左侧的设置按钮</li>
+          <li>进入“账号”区域</li>
+          <li>点击“删除账号与本机数据”</li>
+          <li>在确认弹窗中再次确认删除</li>
+        </ul>
+        <p>删除后会清空这台设备上的任务、子任务、标签、复盘和本地备份，且不可恢复。</p>
+      </article>
+
+      <article class="card">
+        <h2>订阅与内购</h2>
+        <p>如需查看订阅或永久版购买入口，可在 App 内按以下路径进入：</p>
+        <ul>
+          <li>首页</li>
+          <li>点击顶部第二排最左侧的设置按钮</li>
+          <li>在设置面板中查看“专业版 / 订阅 / 恢复购买”相关入口</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h2>相关页面</h2>
+        <p><a href="./privacy.html">查看隐私政策</a></p>
+      </article>
+    </section>
+  </main>
+</body>
+</html>
